@@ -13,3 +13,7 @@ This is the site where we actively discuss new development for Ottemo Commerce. 
 [[Module Bootstrap Process]] - there is a desire to update the bootstrap process for modules and what we refer to as managers of a module in Ottemo.
 
 [[Move Request Context from PCs to Frames]] - in golang 1.9 the golang compiler begin to inline functions forcing us to change how we track the call stack for incoming rest requests.  
+
+[[Drop support for MongoDB]] - often in commerce you need transaction support. MongoDB does not support transactions natively and we would need to add transaction support at the application level.
+
+[[Remove the realtime stats package]] - this code is really buggy and difficult to maintain. It is probably better to support/use [fathom](https://github.com/usefathom/fathom) and allow site owners to upgrade to a paid service as needed. 

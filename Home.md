@@ -17,3 +17,5 @@ This is the site where we actively discuss new development for Ottemo Commerce. 
 [[Drop support for MongoDB]] - often in commerce you need transaction support. MongoDB does not support transactions natively and we would need to add transaction support at the application level.
 
 [[Remove the realtime stats package]] - this code is really buggy and difficult to maintain. It is probably better to support/use [fathom](https://github.com/usefathom/fathom) and allow site owners to upgrade to a paid service as needed. 
+
+[[Use go-swagger]] - the idea is to support serving a swagger/openapi ui, code generation for clients, generate a spec document vs maintaining a spec document by hand as we have been doing. 

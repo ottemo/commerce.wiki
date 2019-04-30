@@ -1,8 +1,8 @@
 Welcome to the commerce wiki!
 
-This will be the site where we actively discuss new development for Ottemo Commerce. Proposals, drawings, concepts will all live here. Once code is production ready, it will be moved to [the developer site](https://developer.ottemo.io).
-
 We do use godoc extensively in Ottemo and will continue to do so. [Browse our current documentation](https://godoc.org/github.com/ottemo/commerce). 
+
+This is the site where we actively discuss new development for Ottemo Commerce. Proposals, drawings, concepts will all live here. Once code is production ready, the production level documentation is moved to [the developer site](https://developer.ottemo.io).
 
 
 # Proposals
